@@ -1,0 +1,43 @@
+backend:
+  name: github
+  repo: amsuccstudio/decap-test   # CHANGE if your GitHub username or repo name is different
+  branch: main
+
+media_folder: public/uploads      # where uploaded photos are saved in the repo
+public_folder: /uploads           # how the website links to them
+
+collections:
+  - name: site
+    label: Website
+    files:
+      - name: main
+        label: Shop details and prices
+        file: content/site.json
+        fields:
+          - { name: name, label: Business name, widget: string }
+          - { name: tagline, label: Headline, widget: string }
+          - { name: whatsapp, label: WhatsApp number (e.g. 2348012345678), widget: string }
+          - name: products
+            label: Items
+            label_singular: Item
+            widget: list
+            fields:
+              - { name: name, label: Name, widget: string }
+              - { name: price, label: Price, widget: string }
+              - { name: description, label: Description, widget: text, required: false }
+              - { name: image, label: Photo, widget: image, required: false }
+
+  - name: posts
+    label: Blog posts
+    label_singular: Blog post
+    folder: content/posts
+    create: true
+    extension: md
+    slug: "{{slug}}"
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Date, widget: datetime }
+      - { name: description, label: Short summary, widget: string }
+      - { name: image, label: Cover photo, widget: image, required: false }
+      - { name: draft, label: Draft (hide from website), widget: boolean, default: false }
+      - { name: body, label: Post, widget: markdown }

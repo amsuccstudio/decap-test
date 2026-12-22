@@ -1,0 +1,9 @@
+{
+  "name": "My Test Shop",
+  "tagline": "Edit me from /admin/ with Decap CMS",
+  "whatsapp": "2348000000000",
+  "products": [
+    { "name": "Starter Package", "price": "15000", "description": "A short description.", "image": "" },
+    { "name": "Standard Package", "price": "30000", "description": "A short description.", "image": "" }
+  ]
+}
