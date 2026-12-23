@@ -1,9 +1,13 @@
 {
-  "name": "My Test Shop",
-  "tagline": "Edit me from /admin/ with Decap CMS",
-  "whatsapp": "2348000000000",
+  "name": "Baoku Block",
+  "tagline": "we sell block ",
+  "whatsapp": "2348079444199",
   "products": [
-    { "name": "Starter Package", "price": "15000", "description": "A short description.", "image": "" },
-    { "name": "Standard Package", "price": "30000", "description": "A short description.", "image": "" }
+    {
+      "name": "Starter Package",
+      "price": "15000",
+      "description": "A short description.",
+      "image": "/uploads/img_0775.jpeg"
+    }
   ]
 }
